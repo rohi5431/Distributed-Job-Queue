@@ -1,4 +1,4 @@
-## 🚀 Hybrid AI Job Queue(Real-Time + Scalable + AI-Powered)
+## 🚀 Hybrid AI Job Queue (Real-Time + Scalable + AI-Powered)
 
 > A **production-grade distributed job queue system** with **real-time monitoring dashboard**, **AI-powered failure diagnosis**, **hybrid local + cloud failure triage**, and **priority-based scheduling**, built using **Node.js, BullMQ, Redis, WebSockets, Google Gemini API, and a fine-tuned local LLM** — inspired by architectures used at Uber, Zomato, and Amazon.
 
